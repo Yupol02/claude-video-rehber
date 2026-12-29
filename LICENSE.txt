@@ -1,0 +1,5 @@
+Motor! / Action! guide (pages, PDFs, images, text): Copyright (c) 2026 Yusuf Polat (Polat Labs)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The motor-video and motion-video skills and the page code: MIT, see LICENSE-skill.txt
+Fonts: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License 1.1, loaded from Google Fonts.
